@@ -69,10 +69,14 @@ $theme-colors: (
   --bs-tertiary: #ffe5d2;
   --bs-body-bg: #ffffff;
   --bs-body-color: #000000;
-  --btn-toggle-theme: #ffe5d2;
-  --btn-theme-shadow: #f57f7f;
-  --bs-nav-link-color: var(--bs-body-color);
-  --bs-dropdown-link-active-bg: var(--bs-secondary);
+  --bs-card-bg: var(--bs-tertiary);
+
+  --btn-toggle-theme: var(--bs-tertiary);
+
+  .dropdown-menu{
+    --bs-dropdown-link-active-color: var(--bs-body-color);
+    --bs-dropdown-link-active-bg: var(--bs-tertiary);
+  }
 }
 
 [data-bs-theme="dark"] {
@@ -81,10 +85,14 @@ $theme-colors: (
   --bs-tertiary: #6959a2;
   --bs-body-bg: #483888;
   --bs-body-color: #ffffff;
-  --btn-toggle-theme: #6959a2;
-  --btn-theme-shadow: #867ca9;
-  --bs-nav-link-color: var(--bs-body-color);
-  --bs-dropdown-link-active-bg: var(--bs-secondary);
+  --bs-card-bg: red;
+
+  --btn-toggle-theme: var(--bs-tertiary);
+
+  .dropdown-menu{
+    --bs-dropdown-link-active-color: var(--bs-body-color);
+    --bs-dropdown-link-active-bg: var(--bs-tertiary);
+  }
 }
 
 // .bg-tertiary{

@@ -8,13 +8,32 @@
   "HOME": {
 
     "TITLE": "Desarrollador de software",
-    "SUBTITLE": "Comprometido con la creación de software"
+    "SUBTITLE": "Comprometido con la creación de software",
+    "CARD-PROJECTS": "He trabajado en una variedad de proyectos, explorando diferentes enfoques y tecnologías para resolver problemas complejos. Estas experiencias me han permitido desarrollar soluciones adaptables, mejorar mis habilidades técnicas y ampliar mi perspectiva sobre el desarrollo de software."
 
+  },
+  "ABOUT": {
+    "TITLE":"Sobre mi",
+    "DESCRIPTION1": "Soy desarrollador de software con experiencia en la creación y mantenimiento de aplicaciones web, tanto en frontend como en backend. Domino tecnologías como Angular, JavaScript, TypeScript, Node.js, NestJS, C#, ASP.NET, Python, MySQL y PostgreSQL.",
+    "DESCRIPTION2": "Me caracterizo por ser una persona analítica, autodidacta y orientada a la resolución de problemas. Disfruto aprender nuevas tecnologías, diseñar soluciones eficientes y desarrollar software de calidad, priorizando la mantenibilidad, el rendimiento y la experiencia del usuario."
+    
   },
   "PROJECTS": {
     "PROJECT1": {
-      "TITLE": "Bitacora de empleados",
-      "PREVIEW": "Plataforma web para la gestión integral de incidencias y eventos laborales de empleados.Permite registrar, consultar y administrar vacaciones, permisos, faltas, retardos y tiempo extra. Cuenta con vistas de calendario y listas para facilitar el seguimiento de eventos. Incluye autenticación, control de acceso por roles y gestión de información de distintos empleados. Desarrollada con Angular, NestJS, TypeORM y MySQL."
+      "TITLE": "Sistema de gestión de empleados y eventos",
+      "PREVIEW": "Plataforma web para la gestión integral de incidencias y eventos laborales de empleados.Permite registrar, consultar y administrar vacaciones, permisos, faltas, retardos y tiempo extra. Cuenta con vistas de calendario y listas para facilitar el seguimiento de eventos. Incluye autenticación, control de acceso por roles y gestión de información de distintos empleados. Desarrollada con Angular, NestJS, TypeORM y MySQL.",
+      "TEXT1": "Aplicación web para administrar empleados, perfiles, incidencias, permisos, vacaciones y eventos laborales. El sistema permite gestionar el ciclo de vida de los eventos, sus periodos de autorización y diferentes roles de usuario desde una interfaz centralizada.",
+      "TEXT2": "La gestión de incidencias y eventos laborales requería centralizar información que anteriormente podía encontrarse distribuida entre diferentes registros y procesos manuales. Esto dificultaba consultar el historial de los empleados, controlar autorizaciones y mantener una visión clara de los eventos registrados.",
+      "TECHNOLOGIES-SUBTITLE": "Tecnologías utilizadas en el desarrollo del proyecto",
+      "TECH-LIST": {
+        "TECH-ITEM-1":"Angular",
+        "TECH-ITEM-2":"Bootstrap",
+        "TECH-ITEM-3":"Nest JS",
+        "TECH-ITEM-4":"MySQL"
+      },
+      "TECH-ADDITIONAL": "Adicionalmente durante el desarrollo del proyecto se utilizaron tecnologías para la gestión de tiempos de desarrollo y control de versiones como BITBUCKET y JIRA"
+
+
     },
     "PROJECT2": {
       "TITLE": "Bitacora de empleados",
