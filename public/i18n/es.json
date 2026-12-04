@@ -24,20 +24,25 @@
       "PREVIEW": "Plataforma web para la gestión integral de incidencias y eventos laborales de empleados.Permite registrar, consultar y administrar vacaciones, permisos, faltas, retardos y tiempo extra. Cuenta con vistas de calendario y listas para facilitar el seguimiento de eventos. Incluye autenticación, control de acceso por roles y gestión de información de distintos empleados. Desarrollada con Angular, NestJS, TypeORM y MySQL.",
       "TEXT1": "Aplicación web para administrar empleados, perfiles, incidencias, permisos, vacaciones y eventos laborales. El sistema permite gestionar el ciclo de vida de los eventos, sus periodos de autorización y diferentes roles de usuario desde una interfaz centralizada.",
       "TEXT2": "La gestión de incidencias y eventos laborales requería centralizar información que anteriormente podía encontrarse distribuida entre diferentes registros y procesos manuales. Esto dificultaba consultar el historial de los empleados, controlar autorizaciones y mantener una visión clara de los eventos registrados.",
-      "TECHNOLOGIES-SUBTITLE": "Tecnologías utilizadas en el desarrollo del proyecto",
+      "PROCESS-SUB":"Proceso de análisis y definición de construcción",
+      "TEXT3":"Se realizó un proceso de análisis y recopilación de requerimientos para identificar las necesidades de la empresa y definir las funcionalidades de un sistema orientado a gestionar diversos procesos relacionados con el personal. El objetivo fue desarrollar una solución eficiente, confiable y consistente que facilitara la administración de dichos procesos.",
+      "TEXT4":"En colaboración con los responsables del proyecto, se seleccionaron tecnologías flexibles y confiables, considerando factores como el número potencial de usuarios, el volumen de información gestionada y almacenada, y la infraestructura informática de la empresa. Se optó por desarrollar una aplicación web accesible desde navegadores, teniendo en cuenta la diversidad de dispositivos y sistemas operativos utilizados dentro de la organización.",
+      "TECHNOLOGIES-SUB": "Tecnologías utilizadas en el desarrollo del proyecto",
       "TECH-LIST": {
         "TECH-ITEM-1":"Angular",
         "TECH-ITEM-2":"Bootstrap",
         "TECH-ITEM-3":"Nest JS",
         "TECH-ITEM-4":"MySQL"
       },
-      "TECH-ADDITIONAL": "Adicionalmente durante el desarrollo del proyecto se utilizaron tecnologías para la gestión de tiempos de desarrollo y control de versiones como BITBUCKET y JIRA"
+      "TECH-ADDITIONAL": "Adicionalmente se utilizaron herramientas como Bitbucket y Jira durante el desarrollo del proyecto para la gestión de tiempos de construcción, distribución de tareas y control de versiones.",
+      "FUNCTIONALITY-SUB":"Funcionalidad",
+      "TEXT5":"El sistema permite gestionar eventos relacionados con los colaboradores de la organización, ofreciendo diferentes tipos de eventos y niveles de acceso para su creación, edición y consulta. Los usuarios cuentan con un dashboard que incluye un calendario donde pueden visualizar los eventos asociados a su perfil a lo largo del tiempo. Asimismo, los colaboradores pueden generar solicitudes de permisos, vacaciones y horas extra, las cuales son revisadas por usuarios con privilegios administrativos, quienes tienen la facultad de aprobarlas, autorizarlas, rechazarlas o cancelarlas."
 
 
     },
     "PROJECT2": {
-      "TITLE": "Bitacora de empleados",
-      "PREVIEW": "Plataforma web para la gestión integral de incidencias y eventos laborales de empleados.Permite registrar, consultar y administrar vacaciones, permisos, faltas, retardos y tiempo extra. Cuenta con vistas de calendario y listas para facilitar el seguimiento de eventos. Incluye autenticación, control de acceso por roles y gestión de información de distintos empleados. Desarrollada con Angular, NestJS, TypeORM y MySQL."
+      "TITLE": "Expenses tracker (rastreador de gastos)",
+      "PREVIEW": "Proyecto personal para gestionar mis ingresos y egresos económicos"
     }
   },
   "BUTTONS": {

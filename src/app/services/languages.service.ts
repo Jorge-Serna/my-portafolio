@@ -12,18 +12,20 @@ export class LanguagesService {
 
   constructor(){
 
-    const savedLang = localStorage.getItem('lang') as 'es' | 'en' | null;
+    const storedLang = localStorage.getItem('lang');
+
+    if( storedLang ){
+      this.translateService.use( storedLang );
+    }
 
     this.translateService.onLangChange.subscribe( e => {
-      this.currentLang.set( e.lang )
+      this.currentLang.set( e.lang );
+      localStorage.setItem( 'lang', e.lang );
     })
   }
 
   setLanguage(lang: string){
-
     this.translateService.use(lang);
-    localStorage.setItem('lang', lang);
-    
   }
   
 }

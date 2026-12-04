@@ -21,18 +21,23 @@
       "PREVIEW": "Web platform for comprehensive management of employee work-related incidents and events Allows users to register, view, and manage vacations, leaves of absence, absences, tardiness, and overtime. Features calendar views and lists for easy event tracking. Includes authentication, role-based access control, and management of information for multiple employees. Developed with Angular, NestJS, TypeORM, and MySQL.",
       "TEXT1": "A web application for managing employees, profiles, incidents, leave, vacations, and work events. The system allows you to manage the lifecycle of events, their authorization periods, and different user roles from a centralized interface.",
       "TEXT2": "Managing workplace incidents and events required centralizing information that was previously scattered across different records and manual processes. This made it difficult to access employee histories, control authorizations, and maintain a clear overview of recorded events.",
-      "TECHNOLOGIES-SUBTITLE": "Used technologies for this project",
+      "PROCESS-SUB":"Analysis process and construction definition",
+      "TEXT3":"A requirements analysis was conducted to identify the company's needs and define the functionalities of a system designed to manage various employee-related processes. The goal was to develop an efficient, reliable, and consistent solution that would streamline the administration of these processes.",
+      "TEXT4":"In collaboration with the project stakeholders, flexible and reliable technologies were selected based on factors such as the potential number of users, the volume of data processed and stored, and the company's IT infrastructure. A browser-based web application was chosen to ensure compatibility with the different devices and operating systems used across the organization.",
+      "TECHNOLOGIES-SUB": "Used technologies in project development",
       "TECH-LIST": {
         "TECH-ITEM-1":"Angular",
         "TECH-ITEM-2":"Bootstrap",
         "TECH-ITEM-3":"Nest JS",
         "TECH-ITEM-4":"MySQL"
       },
-      "TECH-ADDITIONAL": "Some other technologies were additionaly used for managin development time and process and version control such as BITBUCKET and JIRA"
+      "TECH-ADDITIONAL": "Some other technologies were additionaly used for managin development time and process and version control such as BITBUCKET and JIRA",
+      "FUNCTIONALITY-SUB":"Functionality",
+      "TEXT5":"The system enables the management of employee-related events, providing different event types and access levels for their creation, editing, and viewing. Users have access to a dashboard featuring a calendar that allows them to track events associated with their profiles over time. Additionally, employees can submit requests for leave, vacation, and overtime, which are reviewed by users with administrative privileges. These users are authorized to approve, reject, or cancel such requests."
     },
     "PROJECT2": {
       "TITLE": "Expences tracker",
-      "PREVIEW": ""
+      "PREVIEW": "Personal project to manage monetary incomes and outcomes"
     }
   },
   "BUTTONS": {

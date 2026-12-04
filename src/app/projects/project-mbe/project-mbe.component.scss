@@ -1,10 +1,12 @@
-.img-container{
-    width: 80%;
-    overflow: hidden;
-}
 
-.img-container img{
-    display: block;
-    width: 100%;
-    height: auto;
+@media( min-width: 1200px ){
+
+    .img-container{
+        margin-inline: 8rem;
+    }
+
+    .img-container-md{
+        margin-inline: 16rem;
+    }
+    
 }
