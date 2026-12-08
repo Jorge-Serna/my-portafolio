@@ -40,6 +40,26 @@
       "PREVIEW": "Personal project to manage monetary incomes and outcomes"
     }
   },
+
+  "BLOG": {
+    "ARTICLE1": {
+      "TITLE": "Neumorphism",
+      "OVERVIEW": "UI Design style composed with minimalist features like soft shadows that make elements alive having a 3D aspect"
+    },
+    "ARTICLE2": {
+      "TITLE": "Flat illustrations",
+      "OVERVIEW": "A particularity of some modern applications is that they contain flat 2D illustrations with styles reminiscent of 1980s cartoon designs"
+    }
+  },
+
+  "FOOTER": {
+    "DESCRIPTION": "Software developer engineer",
+    "ABOUT": {
+      "WHO_AM_I": "Who am I?",
+      "CONTACT": "Contact information"
+    }
+  },
+
   "BUTTONS": {
     "BTN_SEE_MORE": "See more"
   }

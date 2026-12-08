@@ -9,6 +9,7 @@ import { BlogComponent } from './blog/blog.component';
 import { BlogMenuComponent } from './blog/blog-menu/blog-menu.component';
 import { BlogArticle1Component } from './blog/blog-article-1/blog-article-1.component';
 import { BlogArticle2Component } from './blog/blog-article-2/blog-article-2.component';
+import { ProjectExpensesTrackerComponent } from './projects/project-expenses-tracker/project-expenses-tracker.component';
 
 export const routes: Routes = [
     { path: '', component: LayoutComponent, children: [
@@ -34,8 +35,12 @@ export const routes: Routes = [
                     component: ProjectsMenuComponent
                 },
                 {
-                    path: 'mbe',
+                    path: 'events-system',
                     component: ProjectMbeComponent
+                },
+                {
+                    path: 'expenses-tracker',
+                    component: ProjectExpensesTrackerComponent
                 }
             ]
         },

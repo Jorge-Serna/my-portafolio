@@ -21,7 +21,7 @@
   "PROJECTS": {
     "PROJECT1": {
       "TITLE": "Sistema de gestión de empleados y eventos",
-      "PREVIEW": "Plataforma web para la gestión integral de incidencias y eventos laborales de empleados.Permite registrar, consultar y administrar vacaciones, permisos, faltas, retardos y tiempo extra. Cuenta con vistas de calendario y listas para facilitar el seguimiento de eventos. Incluye autenticación, control de acceso por roles y gestión de información de distintos empleados. Desarrollada con Angular, NestJS, TypeORM y MySQL.",
+      "PREVIEW": "Plataforma web para la gestión integral de incidencias y eventos laborales de empleados. Permite registrar, consultar y administrar vacaciones, permisos, faltas, retardos y tiempo extra. Cuenta con vistas de calendario y listas para facilitar el seguimiento de eventos. Incluye autenticación, control de acceso por roles y gestión de información de distintos empleados. Desarrollada con Angular, NestJS, TypeORM y MySQL.",
       "TEXT1": "Aplicación web para administrar empleados, perfiles, incidencias, permisos, vacaciones y eventos laborales. El sistema permite gestionar el ciclo de vida de los eventos, sus periodos de autorización y diferentes roles de usuario desde una interfaz centralizada.",
       "TEXT2": "La gestión de incidencias y eventos laborales requería centralizar información que anteriormente podía encontrarse distribuida entre diferentes registros y procesos manuales. Esto dificultaba consultar el historial de los empleados, controlar autorizaciones y mantener una visión clara de los eventos registrados.",
       "PROCESS-SUB":"Proceso de análisis y definición de construcción",
@@ -43,6 +43,23 @@
     "PROJECT2": {
       "TITLE": "Expenses tracker (rastreador de gastos)",
       "PREVIEW": "Proyecto personal para gestionar mis ingresos y egresos económicos"
+    }
+  },
+   "BLOG": {
+    "ARTICLE1": {
+      "TITLE": "Neumorphism",
+      "OVERVIEW": "Estilo de diseño UI que se compone de detalles minimalistas como sombras suaves que dan un aspecto 3D de vivesa al elemento"
+    },
+    "ARTICLE2": {
+      "TITLE": "Ilustraciones planas",
+      "OVERVIEW": "Una curiosidad de muchas aplicaciones modernas es recurrir a mostrar ilutstraciones planas en 2D con estilos que asimilan a los diseños de caricaturas de los años 80's"
+    }
+  },
+    "FOOTER": {
+    "DESCRIPTION": "Ingeniero en desarrollo y gestión de software",
+    "ABOUT": {
+      "WHO_AM_I": "¿Quién soy?",
+      "CONTACT": "Información de contacto"
     }
   },
   "BUTTONS": {

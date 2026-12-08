@@ -1,71 +1,46 @@
 <div class="container my-5">
 
-    <div class="row mb-5 g-5 justify-content-around">
-        <div class="col-12 col-md-6 col-xl-3">
-            <div class="custom-card border border-secondary rounded-4 h-100">
-                <div class="img-container" ></div>
-                <div class="h-100 d-flex flex-column p-3">
-                    <h5>Neumorphism</h5>
-                    <div class="flex-grow-1 mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat incidunt, nihil necessitatibus eligendi totam cum pariatur. Aspernatur accusantium quidem modi. Sint amet ratione placeat minima.</div>
-                    <button class="btn btn-black" routerLink="article-1">See more</button>
-                </div>
-            </div>
-        </div>
-        <div class="col-12 col-md-6 col-xl-3">
-            <div class="custom-card border border-secondary rounded-4 h-100">
-                <div class="img-container" ></div>
-                <div class="h-100 d-flex flex-column p-3">
-                    <h5>Hello world</h5>
-                    <div class="flex-grow-1 mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat incidunt, nihil necessitatibus eligendi totam cum pariatur.</div>
-                    <button class="btn btn-black">See more</button>
-                </div>
-            </div>
-        </div>
-        <div class="col-12 col-md-6 col-xl-3">
-            <div class="custom-card border border-secondary rounded-4 h-100">
-                <div class="img-container" ></div>
-                <div class="h-100 d-flex flex-column p-3">
-                    <h5>Hello world</h5>
-                    <div class="flex-grow-1 mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat incidunt, nihil necessitatibus eligendi totam cum pariatur. Aspernatur accusantium quidem modi. Sint amet ratione placeat minima.</div>
-                    <button class="btn btn-black">See more</button>
-                </div>
-            </div>
-        </div>
-        <div class="col-12 col-md-6 col-xl-3">
-            <div class="custom-card border border-secondary rounded-4 h-100">
-                <div class="img-container" ></div>
-                <div class="h-100 d-flex flex-column p-3">
-                    <h5>Hello world</h5>
-                    <div class="flex-grow-1 mb-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Placeat incidunt, nihil necessitatibus eligendi totam cum pariatur. Aspernatur accusantium quidem modi. Sint amet ratione placeat minima.</div>
-                    <button class="btn btn-black">See more</button>
-                </div>
-            </div>
-        </div>
-    </div>
+    <div class="row mb-5 g-5">
 
-    <div class="row row-cols-1 row-cols-md-4 g-5">
-        <div class="col">
-            <div class="card border-secondary h-100">
-                <img src="images/133901640096172979.jpg" class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h5 class="card-title">First article</h5>
-                    <p class="card-text">This is a longer card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</p>
-                    <button class="btn btn-black" routerLink="article-1">Ver más</button>
+        <div class="col-12 col-md-6 col-xl-3">
+            <div class="custom-bg rounded-4 h-100">
+                <div class="img-container"></div>
+
+                <div class="h-100 d-flex flex-column p-3 justify-content-between">
+
+                    <div>
+                        <h5>{{'BLOG.ARTICLE1.TITLE' | translate}}</h5>
+                        <div class="flex-grow-1 mb-3">{{'BLOG.ARTICLE1.OVERVIEW' | translate}}</div>
+                    </div>
+
+                    <div>
+                        <button class="btn btn-black" routerLink="article-1">
+                            {{'BUTTONS.BTN_SEE_MORE' | translate}}
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
 
-        <div class="col">
-            <div class="card border-secondary h-100">
-                <img src="images/133901640096172979.jpg" class="card-img-top" alt="...">
-                <div class="card-body">
-                    <h5 class="card-title">Second article</h5>
-                    <p class="card-text">En to additional content. This content is a little bit longer.</p>
-                    <button class="btn btn-black" routerLink="article-2">Ver más</button>
+
+        <div class="col-12 col-md-6 col-xl-3">
+            <div class="custom-bg rounded-4 h-100">
+                <div class="img-container"></div>
+
+                <div class="h-100 d-flex flex-column p-3 justify-content-between">
+
+                    <div>
+                        <h5>{{'BLOG.ARTICLE2.TITLE' | translate}}</h5>
+                        <div class="flex-grow-1 mb-3">{{'BLOG.ARTICLE2.OVERVIEW' | translate}}</div>
+                    </div>
+
+                    <div>
+                        <button class="btn btn-black" routerLink="article-1">
+                            {{'BUTTONS.BTN_SEE_MORE' | translate}}
+                        </button>
+                    </div>
                 </div>
             </div>
         </div>
-
-    </div>
 
 </div>
