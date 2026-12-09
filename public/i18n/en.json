@@ -8,7 +8,8 @@
   "HOME": {
     "TITLE": "Software developer",
     "SUBTITLE": "I am committed with crafting nice and reliable software",
-    "CARD-PROJECTS": "I have worked on a variety of projects, exploring different approaches and technologies to solve complex problems. These experiences have helped me develop adaptable solutions, improve my technical skills, and build a broader perspective on software development."
+    "CARD-PROJECTS": "I have worked on a variety of projects, exploring different approaches and technologies to solve complex problems. These experiences have helped me develop adaptable solutions, improve my technical skills, and build a broader perspective on software development.",
+    "END-TEXT": "I believe software development goes beyond writing code: it involves understanding problems, analyzing needs, and finding solutions that are efficient, reliable, and sustainable. I'm interested in exploring new technologies, learning different approaches, and understanding how the various components of a system interact to build applications that deliver value and address real-world needs."
   },
   "ABOUT": {
     "TITLE":"About me",
