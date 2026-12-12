@@ -1,16 +1,22 @@
-<div class="container my-5">
+<div class="container my-3 my-xl-5">
 
     <h3>{{ 'PROJECTS.PROJECT2.TITLE' | translate }}</h3>
-    <p>{{ 'PROJECTS.PROJECT1.TEXT1' | translate }}</p>
+    <p class="mb-3">{{ 'PROJECTS.PROJECT2.TEXT1' | translate }}</p>
+
+    <div class="text-center">
+        <a href="https://floraincognita.shinyapps.io/krautschau/_w_c677b47ff0204bfca24539b93576eb48/#!/" target="_blank">
+            {{'PROJECTS.PROJECT2.LINK-TEXT' | translate }}
+        </a>
+    </div>
 
     <div class="img-container">
-        <app-monitor [src]="'images/krautschau/krautschau-1.png'" [ulrText]="'https://floraincognita.shinyapps.io/krautschau'"></app-monitor>
+        <app-monitor [src]="'images/krautschau/krautschau-1.png'" [ulrText]="'https://floraincognita'"></app-monitor>
     </div>
 
     <p>{{ 'PROJECTS.PROJECT1.TEXT1' | translate }}</p>
 
     <div class="img-container">
-        <app-monitor [src]="'images/krautschau/krautschau-2.png'" [ulrText]="'https://floraincognita.shinyapps.io/krautschau'"></app-monitor>
+        <app-monitor [src]="'images/krautschau/krautschau-2.png'" [ulrText]="'https://floraincognita'"></app-monitor>
     </div>
 
 </div>

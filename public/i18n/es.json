@@ -48,8 +48,9 @@
     },
     "PROJECT2": {
       "TITLE": "Krautschau",
-      "PREVIEW": "Proyecto personal para gestionar mis ingresos y egresos económicos",
-      "TEXT1": ""
+      "PREVIEW": "Colaboré en el diseño y desarrollo de un dashboard interactivo para visualizar observaciones de especies a nivel mundial. Mediante R, los datos de observación fueron filtrados y procesados para identificar patrones y tendencias relevantes, mientras que JavaScript y distintas librerías de visualización permitieron construir gráficas y mapas interactivos que facilitan a los investigadores la exploración y el análisis de información científica a lo largo del tiempo.",
+      "LINK-TEXT": "Visitar el sitio", 
+      "TEXT1": "Colaboré en el diseño y desarrollo de un dashboard interactivo que permite visualizar observaciones de especies de distintas partes del mundo para apoyar la investigación científica. La plataforma centraliza datos de observación y facilita su análisis a lo largo del tiempo, ayudando a los investigadores a identificar patrones de comportamiento, cambios ambientales y posibles amenazas para distintas especies."
     },
     "PROJECT3": {
       "TITLE": "Expenses tracker (rastreador de gastos)",

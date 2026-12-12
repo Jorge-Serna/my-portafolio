@@ -43,8 +43,10 @@
     },
     "PROJECT2": {
       "TITLE": "Krautschau",
-      "PREVIEW": "Personal project to manage monetary incomes and outcomes",
-      "TEXT1": ""
+      "PREVIEW": "I contributed to the design and development of an interactive dashboard for visualizing worldwide species observations. Using R, observation data was filtered and processed to identify relevant patterns and trends, while JavaScript and visualization libraries were used to build interactive charts and maps, enabling researchers to explore and analyze scientific data over time.",
+      "LINK-TEXT": "Visit site", 
+      "TEXT1": "I contributed to the design and development of an interactive dashboard that visualizes species observations from around the world to support scientific research. The platform brings together observation data and enables researchers to analyze trends over time, helping them identify behavioral patterns, environmental changes, and potential threats to different species.",
+      "TEXT2": ""
     },
     "PROJECT3": {
       "TITLE": "Expences tracker",
