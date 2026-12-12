@@ -1,0 +1,28 @@
+.monitor-frame{
+    border-radius: 0.6rem;
+    margin: 1.5rem 0;
+    overflow: hidden;
+    background: #5b5b5b;
+    box-shadow: inset 12px 12px 15px #787878,
+                inset -12px -12px 24px #666666;
+}
+
+.screen{
+    background-color: #fcfcfc;
+    width: 100%;
+    box-shadow: -1px 1px 4px 6px rgba(227, 249, 255, 0.6);
+}
+
+.custom-navbar{
+    background-color: var(--custom-navbar);
+}
+
+.custom-search-bar{
+    background-color: var(--custom-search-bar);
+}
+
+.circle{
+    width: 0.8em;
+    height: 0.8em;
+    border-radius: 0.4em;
+}

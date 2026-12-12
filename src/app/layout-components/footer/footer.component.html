@@ -4,80 +4,94 @@
         <div class="row gy-4 gy-xl-0">
 
             
-            <div class="col-xl-3">
-                <div>
-                    <div class="d-flex align-items-center">
-                        <i class="bi bi-arrow-through-heart lh-1 me-2 fs-3"></i>
-                        <div>Jorge Serna</div>
+            <div class=" col-md-6 col-xl-3">
+
+                <div class="d-flex justify-content-center justify-content-md-start">
+                    <div>
+                        <div class="vt323 fs-1 lh-1">JORGE SERNA</div>
+
+                        <div class="d-flex justify-content-center fs-4">
+                            <a class="custom-link" target="_blank" href="https://github.com/Jorge-Serna">
+                                <i class="bi bi-github mx-2"></i>
+                            </a>
+                            <a class="custom-link" target="_blank" href="https://linkedin.com/in/jorge-serna-serna">
+                                <i class="bi bi-linkedin mx-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class=" col-md-6 col-xl-3">
+                
+                <div class="mb-2">
+                    <a [routerLink]="['./projects']"
+                    class="custom-link link-underline link-underline-opacity-0 fw-medium mb-2">
+                        {{'NAVBAR.PROJECTS' | translate}}
+                    </a>
+                </div>
+
+                <div class="fs-7">
+                    <div class="mb-1">
+                        <a [routerLink]="['./projects/events-system']"
+                        class="custom-link link-offset-2 mb-2">
+                            {{'PROJECTS.PROJECT1.TITLE' | translate}}
+                        </a>
+                    </div>
+                    <div class="mb-1">
+                        <a [routerLink]="['./projects/expenses-tracker']"
+                        class="custom-link link-offset-2 mb-2">
+                            {{'PROJECTS.PROJECT3.TITLE' | translate}}
+                        </a>
                     </div>
                 </div>
             </div>
 
 
-            <div class="col-xl-3">
-                <a
-                [routerLink]="['./about']"
-                class="custom-link link-underline link-underline-opacity-0 fw-medium mb-2">
-                    {{'NAVBAR.ABOUT' | translate}}
-                </a>
-
-                <div class="fs-7">
-                    <a 
-                    [routerLink]="['./about']"
-                    class="custom-link link-offset-2 mb-2">
-                        {{'FOOTER.ABOUT.WHO_AM_I' | translate}}
-                    </a>
-                    <a 
-                    [routerLink]="['./about']"
-                    class="custom-link link-offset-2 mb-2">
-                        {{'FOOTER.ABOUT.CONTACT' | translate}}
-                    </a>
-                </div>
-            </div>
-
-
-            <div class="col-xl-3">
+            <div class=" col-md-6 col-xl-3">
                 
-                <a
-                [routerLink]="['./projects']"
-                class="custom-link link-underline link-underline-opacity-0 fw-medium mb-2">
-                    {{'NAVBAR.PROJECTS' | translate}}
-                </a>
+                <div class="mb-1">
+                    <a
+                    [routerLink]="['./about']"
+                    class="custom-link link-underline link-underline-opacity-0 fw-medium mb-2">
+                        {{'NAVBAR.ABOUT' | translate}}
+                    </a>
+                </div>
 
                 <div class="fs-7">
-                    <a 
-                    [routerLink]="['./projects/events-system']"
-                    class="custom-link link-offset-2 mb-2">
-                        {{'PROJECTS.PROJECT1.TITLE' | translate}}
-                    </a>
-                    <a 
-                    [routerLink]="['./projects/expenses-tracker']"
-                    class="custom-link link-offset-2 mb-2">
-                        {{'PROJECTS.PROJECT2.TITLE' | translate}}
-                    </a>
+                    <div class="mb-1">
+                        <a 
+                        [routerLink]="['./about']"
+                        class="custom-link link-offset-2 mb-2">
+                            {{'FOOTER.ABOUT.WHO_AM_I' | translate}}
+                        </a>
+                    </div>
                 </div>
             </div>
 
 
-            <div class="col-xl-3">
-                <a
-                [routerLink]="['./blog']"
-                class="custom-link link-underline link-underline-opacity-0 fw-medium mb-2">
-                    {{'NAVBAR.BLOG' | translate}}
-                </a>
-                <div class="fs-7">
-                    <a 
-                    [routerLink]="['./blog/article-1']"
-                    class="custom-link link-offset-2 mb-2">
-                        {{'BLOG.ARTICLE1.TITLE' | translate}}
-                    </a>
-                    <a 
-                    [routerLink]="['./blog/article-1']"
-                    class="custom-link link-offset-2 mb-2">
-                        {{'BLOG.ARTICLE2.TITLE' | translate}}
+            <div class=" col-md-6 col-xl-3">
+                <div class="mb-1">
+                    <a
+                    [routerLink]="['./blog']"
+                    class="custom-link link-underline link-underline-opacity-0 fw-medium mb-2">
+                        {{'NAVBAR.BLOG' | translate}}
                     </a>
                 </div>
+                <div class="fs-7">
+                    <div class="mb-1">
+                        <a 
+                        [routerLink]="['./blog/article-1']"
+                        class="custom-link link-offset-2 mb-2">
+                            {{'BLOG.ARTICLE1.TITLE' | translate}}
+                        </a>
+                    </div>
+                </div>
             </div>
+
+            
         </div>
     </div>
 

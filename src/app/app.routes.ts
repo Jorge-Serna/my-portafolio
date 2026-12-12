@@ -24,7 +24,7 @@ export const routes: Routes = [
         },
         {
             path: 'about',
-            component: AboutComponent
+            loadComponent: () => import('./about/about.component').then( a => a.AboutComponent)
         },
         {
             path: 'projects',
@@ -41,6 +41,10 @@ export const routes: Routes = [
                 {
                     path: 'expenses-tracker',
                     component: ProjectExpensesTrackerComponent
+                },
+                {
+                    path: 'krautschau',
+                    loadComponent: () => import('./projects/project-krautschau/project-krautschau.component').then( k => k.ProjectKrautschauComponent)
                 }
             ]
         },
@@ -61,6 +65,10 @@ export const routes: Routes = [
                     component: BlogArticle2Component
                 }
             ]
-        }
-    ] },
+        },
+        {
+        path: '**',
+        loadComponent: () => import('./not-found-page/not-found-page.component').then( n => n.NotFoundPageComponent)
+    }
+    ]} 
 ];

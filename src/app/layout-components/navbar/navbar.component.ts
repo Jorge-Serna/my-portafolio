@@ -3,12 +3,14 @@ import { RouterLink } from "@angular/router";
 import { LanguagesService } from '../../services/languages.service';
 import { CommonModule } from '@angular/common';
 import { ThemeService } from '../../services/theme.service';
+import { TranslatePipe } from '@ngx-translate/core';
 
 @Component({
     selector: 'app-navbar',
     imports: [
       RouterLink,
-      CommonModule
+      CommonModule,
+      TranslatePipe
     ],
     templateUrl: './navbar.component.html',
     styleUrl: './navbar.component.scss'

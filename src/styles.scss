@@ -17,9 +17,15 @@ $theme-colors: (
 
   "green-200": $green-200,
   "green-300": $green-300,
+  "green-400": $green-400,
+  "green-500": $green-500,
+  "green-600": $green-600,
 
   "red-200": $red-200,
   "red-300": $red-300,
+  "red-400": $red-400,
+  "red-500": $red-500,
+  "red-600": $red-600,
 
   "indigo-100": $indigo-100,
   "indigo-200": $indigo-200,
@@ -35,6 +41,9 @@ $theme-colors: (
   "blue-500": $blue-500,
   "blue-600": $blue-600,
 
+  "yellow-100": $yellow-100,
+  "yellow-200": $yellow-200,
+  "yellow-300": $yellow-300,
   "yellow-400": $yellow-400,
   "yellow-500": $yellow-500,
 
@@ -46,16 +55,13 @@ $theme-colors: (
 
 @import '../node_modules/bootstrap/scss/bootstrap.scss';
 
-// @include font-face('quicksand', '/quicksand-font/Quicksand-Light.ttf', 300);
-// @include font-face('quicksand', '/quicksand-font/Quicksand-Regular.ttf', 400);
-// @include font-face('quicksand', '/quicksand-font/Quicksand-Medium.ttf', 500);
-// @include font-face('quicksand', '/quicksand-font/Quicksand-SemiBold.ttf', 600);
-// @include font-face('quicksand', '/quicksand-font/Quicksand-Bold.ttf', 700);
+@include font-face('vt323', '/fonts/VT323-Regular.ttf', 400);
 
-
-// :root {
-//   --bs-font-sans-serif: 'quicksand', sans-serif, Arial;
-// }
+.vt323{
+  font-family: 'vt323', sans-serif ;
+  word-spacing: -8px;
+  letter-spacing: -0.5px;
+}
 
 .cursor-pointer{
   cursor: pointer;
@@ -73,11 +79,12 @@ $theme-colors: (
   --bs-primary: #ffffff;
   --bs-secondary: #ff631b;
   --bs-tertiary: #ffe5d2;
-  --bs-body-bg: #ffffff;
+  --bs-body-bg: var(--bs-primary);
   --bs-body-color: #000000;
-  --bs-card-bg: var(--bs-tertiary);
 
   --btn-toggle-theme: var(--bs-tertiary);
+  --custom-navbar: rgb(227, 227, 227);
+  --custom-search-bar: var(--bs-primary);
 
   .dropdown-menu{
     --bs-dropdown-link-active-color: var(--bs-body-color);
@@ -86,14 +93,16 @@ $theme-colors: (
 }
 
 [data-bs-theme="dark"] {
-  --bs-primary: #483888;
+  --bs-primary: #524098;
   --bs-secondary: #ff631b;
-  --bs-tertiary: #6959a2;
-  --bs-body-bg: #483888;
+  --bs-tertiary: #7262ab;
+  --bs-body-bg: var(--bs-primary);
   --bs-body-color: #ffffff;
-  --bs-card-bg: red;
+
 
   --btn-toggle-theme: var(--bs-tertiary);
+  --custom-navbar: var(--bs-tertiary);
+  --custom-search-bar: #8a79c7;
 
   .dropdown-menu{
     --bs-dropdown-link-active-color: var(--bs-body-color);

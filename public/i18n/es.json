@@ -3,11 +3,15 @@
     "HOME": "Inicio",
     "ABOUT": "Sobre mí",
     "PROJECTS": "Proyectos",
-    "BLOG": "Blog"
+    "BLOG": "Blog",
+    "LANG": {
+      "ES": "Español",
+      "EN": "Inglés"
+    }
   },
   "HOME": {
 
-    "TITLE": "Desarrollador de software",
+    "TITLE": "Desarrollador de software y diseñador",
     "SUBTITLE": "Comprometido con la creación de software",
     "CARD-PROJECTS": "He trabajado en una variedad de proyectos, explorando diferentes enfoques y tecnologías para resolver problemas complejos. Estas experiencias me han permitido desarrollar soluciones adaptables, mejorar mis habilidades técnicas y ampliar mi perspectiva sobre el desarrollo de software.",
     "END-TEXT": "Creo que el desarrollo de software va más allá de escribir código: implica comprender problemas, analizar necesidades y encontrar soluciones que sean eficientes, confiables y sostenibles. Me interesa explorar nuevas tecnologías, aprender diferentes enfoques y comprender cómo interactúan los distintos componentes de un sistema para construir aplicaciones que aporten valor y respondan a necesidades reales."
@@ -16,7 +20,8 @@
   "ABOUT": {
     "TITLE":"Sobre mi",
     "DESCRIPTION1": "Soy desarrollador de software con experiencia en la creación y mantenimiento de aplicaciones web, tanto en frontend como en backend. Domino tecnologías como Angular, JavaScript, TypeScript, Node.js, NestJS, C#, ASP.NET, Python, MySQL y PostgreSQL.",
-    "DESCRIPTION2": "Me caracterizo por ser una persona analítica, autodidacta y orientada a la resolución de problemas. Disfruto aprender nuevas tecnologías, diseñar soluciones eficientes y desarrollar software de calidad, priorizando la mantenibilidad, el rendimiento y la experiencia del usuario."
+    "DESCRIPTION2": "Me caracterizo por ser una persona analítica, autodidacta y orientada a la resolución de problemas. Disfruto aprender nuevas tecnologías, diseñar soluciones eficientes y desarrollar software de calidad, priorizando la mantenibilidad, el rendimiento y la experiencia del usuario.",
+    "DESCRIPTION3": "Mi formación como Ingeniero en Desarrollo de Software comenzó en Aguascalientes, México, donde adquirí las bases para diseñar y desarrollar soluciones tecnológicas. Durante mi carrera tuve la oportunidad de realizar un intercambio académico en la **TU Ilmenau, Alemania**, experiencia que amplió mi perspectiva académica y profesional en un entorno internacional. Posteriormente, realicé mis prácticas profesionales en el **Max Planck Institute**, donde colaboré en distintos proyectos de desarrollo de software enfocados en la investigación y el reconocimiento de especies biológicas. Esta experiencia me permitió acercarme a la intersección entre la tecnología, la investigación científica y la resolución de problemas del mundo real."
     
   },
   "PROJECTS": {
@@ -42,6 +47,11 @@
 
     },
     "PROJECT2": {
+      "TITLE": "Krautschau",
+      "PREVIEW": "Proyecto personal para gestionar mis ingresos y egresos económicos",
+      "TEXT1": ""
+    },
+    "PROJECT3": {
       "TITLE": "Expenses tracker (rastreador de gastos)",
       "PREVIEW": "Proyecto personal para gestionar mis ingresos y egresos económicos"
     }
@@ -49,7 +59,9 @@
    "BLOG": {
     "ARTICLE1": {
       "TITLE": "Neumorphism",
-      "OVERVIEW": "Estilo de diseño UI que se compone de detalles minimalistas como sombras suaves que dan un aspecto 3D de vivesa al elemento"
+      "OVERVIEW": "Estilo de diseño UI que se compone de detalles minimalistas como sombras suaves que dan un aspecto 3D de vivesa al elemento",
+      "TEXT-1": "La evolución del 2D al 3D ha sido un paso importante y sorprendente en la historia del diseño en general. Aunque quizas en la actualidad el 3D pasa un poco desapercibido, ya que es comun encontrar este tipo de imagenes en muchos sitios. Pero ¿Y el 2D ha desaparecido? Claro que no! al momento de escribir este texto lo que veo en mi pantalla son letras y parrafos en 2D. Lo vivimos bastante. Aunque hay sectores en los que el 3D tiene mayor dominio. Veo las peliculas animadas y en los 90's o en los años 2000 el 2D predominaba, pero ahora es incluso extraño ver animaciones en 2D claro, me refiero a ya saben que empresa de animación con la que la mayoría del mundo crecimos.",
+      "TEXT-2": "Ahora en el presente me he encontrado con un estilo particular en la web."
     },
     "ARTICLE2": {
       "TITLE": "Ilustraciones planas",
@@ -65,5 +77,10 @@
   },
   "BUTTONS": {
     "BTN_SEE_MORE": "Ver más"
+  },
+
+  "ERRORS" : {
+    "NOT-FOUND": "Oops, parece que estas intentando entrar a una ruta inexistente"
   }
+
 }

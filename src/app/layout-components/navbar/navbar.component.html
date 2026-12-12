@@ -3,24 +3,31 @@ style="background-color: var(--bs-primary);">
   <div class="container-fluid px-lg-5">
 
     <a class="navbar-brand" routerLink="/home">
-      <div class="d-flex align-items-center">
-        <i class="bi bi-arrow-through-heart lh-1 me-2 fs-3"></i>
-        <div>Jorge Serna</div>
-      </div>
-      
+      <div class="vt323 fs-1 lh-1 text-secondary">JORGE SERNA</div>
     </a>
 
+    <!-- * * * * * * small screens - collapsable options * * * * * * *-->
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav-bar" aria-controls="nav-bar" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
-
     <div class="collapse navbar-collapse" id="nav-bar">
       <div class="navbar-nav d-lg-none">
-        <a class="nav-link" routerLink="home">Home</a>
-        <a class="nav-link" routerLink="about">About</a>
-        <a class="nav-link" routerLink="projects">Projects</a>
+        <a class="nav-link" routerLink="home">
+          {{'NAVBAR.HOME' | translate }}
+        </a>
+        <a class="nav-link" routerLink="about">
+          {{'NAVBAR.ABOUT' | translate }}
+        </a>
+        <a class="nav-link" routerLink="projects">
+          {{'NAVBAR.PROJECTS' | translate }}
+        </a>
+        <a class="nav-link" routerLink="blog">
+          {{'NAVBAR.BLOG' | translate }}
+        </a>
+        
         <div class="d-flex justify-content-center">
 
+          <!-- * * * * * * dropdown languages * * * * * * *-->
           <div class="dropdown">
             <button class="btn btn-yellow-400 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
               <i class="bi bi-globe2"></i>
@@ -28,12 +35,12 @@ style="background-color: var(--bs-primary);">
             <ul class="dropdown-menu">
               <li>
                 <button class="dropdown-item text-capitalize" type="button" (click)="changeLanguage('en')">
-                  English
+                  {{'NAVBAR.LANG.EN' | translate }}
                 </button>
               </li>
               <li>
                 <button class="dropdown-item text-capitalize" type="button" (click)="changeLanguage('es')">
-                  Spanish
+                  {{'NAVBAR.LANG.ES' | translate }}
                 </button>
               </li>
             </ul>
@@ -43,6 +50,7 @@ style="background-color: var(--bs-primary);">
             <div class="fw-medium text-uppercase">{{currentLang()}}</div>
           </div>
 
+          <!-- * * * * * * switchable buttons theme * * * * * * *-->
           <div class="d-flex">
             <button
             id="light" 
@@ -61,10 +69,15 @@ style="background-color: var(--bs-primary);">
       </div>
     </div>
 
+
+
+
+    <!-- * * * * * * big screens - navbar options * * * * * * *-->
     <div class="d-none d-lg-flex">
 
       <div class="dropdown">
 
+        <!-- * * * * * * dropdown languages * * * * * * *-->
         <button class="btn btn-yellow-400 dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
           <i class="bi bi-globe2"></i>
         </button>
@@ -75,7 +88,7 @@ style="background-color: var(--bs-primary);">
             [class.active]="currentLang() === 'en'"
             type="button" 
             (click)="changeLanguage('en')">
-              English
+              {{'NAVBAR.LANG.EN' | translate }}
             </button>
           </li>
           <li>
@@ -84,17 +97,19 @@ style="background-color: var(--bs-primary);">
             [class.active]="currentLang() === 'es'"
             type="button" 
             (click)="changeLanguage('es')">
-              Spanish
+              {{'NAVBAR.LANG.ES' | translate }}
             </button>
           </li>
 
         </ul>
       </div>
 
+
       <div class="d-flex align-items-center justify-content-center" style="width: 4rem;">
         <div class="fw-medium text-uppercase">{{currentLang()}}</div>
       </div>
 
+      <!-- * * * * * * switchable buttons theme * * * * * * *-->
       <div class="d-flex">
         <button
         id="light" 

@@ -1,6 +1,8 @@
 
 <div class="container my-5">
 
+
+    <!-- * * * * * bitacora de empleados * * * * * -->
     <div class="row mb-5">
 
         <div class="col-12 col-xl-4">
@@ -36,7 +38,11 @@
 
     </div>
 
-    <div class="row">
+
+
+
+    <!-- * * * * * Krautschau * * * * * -->
+    <div class="row mb-5">
 
         <div class="col-12 col-xl-4">
             <div 
@@ -51,6 +57,43 @@
             <div class="fs-4 mb-2">{{ 'PROJECTS.PROJECT2.TITLE' | translate }}</div>
 
             <div class="d-flex flex-wrap fs-8 text-black">
+                <div class="px-2 py-1 rounded-2 me-2 my-1 fw-medium bg-tertiary">R</div>
+                <div class="px-2 py-1 rounded-2 me-2 my-1 fw-medium bg-tertiary">Javascript</div>
+                <div class="px-2 py-1 rounded-2 me-2 my-1 fw-medium bg-blue-100">UX/UI</div>
+            </div>
+
+            <div class="mb-4">
+                {{ 'PROJECTS.PROJECT2.PREVIEW' | translate }}
+            </div>
+
+            <div>
+                <button class="btn btn-black px-4" [routerLink]="['krautschau']">
+                    {{ 'BUTTONS.BTN_SEE_MORE' | translate }}
+                </button>
+            </div>
+            
+        </div>
+
+    </div>
+
+
+
+    <!-- * * * * * expenses tracker * * * * * -->
+    <div class="row">
+
+        <div class="col-12 col-xl-4">
+            <div 
+            class="img-container rounded-4 overflow-hidden"
+            [class.img-container-overlay]="theme() == 'dark'">
+                <img src="images/133901640096172979.jpg" alt="landscape" style="width: 100%; height: auto;">
+            </div>
+        </div>
+
+        <div class="col-12 col-xl-8">
+
+            <div class="fs-4 mb-2">{{ 'PROJECTS.PROJECT3.TITLE' | translate }}</div>
+
+            <div class="d-flex flex-wrap fs-8 text-black">
                 <div class="px-2 py-1 rounded-2 me-2 my-1 fw-medium bg-tertiary">Angular</div>
                 <div class="px-2 py-1 rounded-2 me-2 my-1 fw-medium bg-tertiary">TypeScript</div>
                 <div class="px-2 py-1 rounded-2 me-2 my-1 fw-medium bg-tertiary">ASP .NET Core</div>
@@ -60,7 +103,7 @@
             </div>
 
             <div class="mb-4">
-                {{ 'PROJECTS.PROJECT2.PREVIEW' | translate }}
+                {{ 'PROJECTS.PROJECT3.PREVIEW' | translate }}
             </div>
 
             <div>

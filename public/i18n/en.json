@@ -3,10 +3,14 @@
     "HOME": "Home",
     "ABOUT": "About me",
     "PROJECTS": "Projects",
-    "BLOG": "Blog"
+    "BLOG": "Blog",
+    "LANG": {
+      "ES": "Spanish",
+      "EN": "English"
+    }
   },
   "HOME": {
-    "TITLE": "Software developer",
+    "TITLE": "Software developer and designer",
     "SUBTITLE": "I am committed with crafting nice and reliable software",
     "CARD-PROJECTS": "I have worked on a variety of projects, exploring different approaches and technologies to solve complex problems. These experiences have helped me develop adaptable solutions, improve my technical skills, and build a broader perspective on software development.",
     "END-TEXT": "I believe software development goes beyond writing code: it involves understanding problems, analyzing needs, and finding solutions that are efficient, reliable, and sustainable. I'm interested in exploring new technologies, learning different approaches, and understanding how the various components of a system interact to build applications that deliver value and address real-world needs."
@@ -14,7 +18,8 @@
   "ABOUT": {
     "TITLE":"About me",
     "DESCRIPTION1": "I am a Software Developer with experience in building and maintaining web applications, working across both frontend and backend development. My technical skills include Angular, JavaScript, TypeScript, Node.js, NestJS, C#, ASP.NET, Python, MySQL, and PostgreSQL.",
-    "DESCRIPTION2": "I consider myself an analytical, self-motivated, and problem-solving-oriented developer. I enjoy learning new technologies, designing efficient solutions, and building high-quality software with a strong focus on maintainability, performance, and user experience."
+    "DESCRIPTION2": "I consider myself an analytical, self-motivated, and problem-solving-oriented developer. I enjoy learning new technologies, designing efficient solutions, and building high-quality software with a strong focus on maintainability, performance, and user experience.",
+    "DESCRIPTION3": "My academic journey began in Aguascalientes, Mexico, where I earned my degree in Software Development Engineering and built a strong foundation in software design and development. During my studies, I had the opportunity to participate in an academic exchange at **TU Ilmenau, Germany**, broadening my academic and professional perspective in an international environment. I later completed my professional internship at the **Max Planck Institute**, collaborating on software development projects focused on biological species recognition and scientific research. This experience allowed me to explore the intersection of technology, scientific research, and real-world problem-solving."
   },
   "PROJECTS": {
     "PROJECT1": {
@@ -37,6 +42,11 @@
       "TEXT5":"The system enables the management of employee-related events, providing different event types and access levels for their creation, editing, and viewing. Users have access to a dashboard featuring a calendar that allows them to track events associated with their profiles over time. Additionally, employees can submit requests for leave, vacation, and overtime, which are reviewed by users with administrative privileges. These users are authorized to approve, reject, or cancel such requests."
     },
     "PROJECT2": {
+      "TITLE": "Krautschau",
+      "PREVIEW": "Personal project to manage monetary incomes and outcomes",
+      "TEXT1": ""
+    },
+    "PROJECT3": {
       "TITLE": "Expences tracker",
       "PREVIEW": "Personal project to manage monetary incomes and outcomes"
     }
@@ -45,7 +55,9 @@
   "BLOG": {
     "ARTICLE1": {
       "TITLE": "Neumorphism",
-      "OVERVIEW": "UI Design style composed with minimalist features like soft shadows that make elements alive having a 3D aspect"
+      "OVERVIEW": "UI Design style composed with minimalist features like soft shadows that make elements alive having a 3D aspect",
+      "TEXT-1": "The evolution from 2D to 3D has been a significant and surprising step in the history of design in general. Although 3D may go somewhat unnoticed nowadays, since it's common to find these types of images everywhere, has 2D disappeared? Of course not! As I write this, what I see on my screen are 2D letters and paragraphs. We experienced it quite a bit. Although there are sectors where 3D has greater dominance. I look at animated films, and in the 90s or 2000s, 2D predominated, but now it's even strange to see 2D animations—I'm referring, of course, to that animation company that most of the world grew up with.",
+      "TEXT-2": "Now, in the present, I have come across a particular style on the web."
     },
     "ARTICLE2": {
       "TITLE": "Flat illustrations",
@@ -63,5 +75,11 @@
 
   "BUTTONS": {
     "BTN_SEE_MORE": "See more"
+  },
+
+  "ERRORS" : {
+    "NOT-FOUND": "Oops, it seems you are trying to access a page that does not exist"
   }
+
+
 }
